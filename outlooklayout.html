@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>MY SUNI 뉴스레터</title>
+    <!--[if mso]>
+    <noscript>
+        <xml>
+            <o:OfficeDocumentSettings>
+                <o:AllowPNG/>
+                <o:PixelsPerInch>96</o:PixelsPerInch>
+            </o:OfficeDocumentSettings>
+        </xml>
+    </noscript>
+    <![endif]-->
+    <style>
+        /* 기본 리셋 */
+        body, table, td, p, a, li, blockquote {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+        
+        body {
+            margin: 0 !important;
+            padding: 0 !important;
+            background-color: #f7f9fc;
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+            color: #191f28;
+            width: 100% !important;
+            min-width: 100%;
+        }
+        
+        table {
+            border-collapse: collapse !important;
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+            border-spacing: 0 !important;
+        }
+        
+        td {
+            mso-table-lspace: 0pt !important;
+            mso-table-rspace: 0pt !important;
+            vertical-align: top;
+        }
+        
+        img {
+            border: 0;
+            height: auto;
+            line-height: 100%;
+            outline: none;
+            text-decoration: none;
+            -ms-interpolation-mode: bicubic;
+            display: block;
+            max-width: 100%;
+        }
+        
+        /* 컨테이너 */
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+        
+        /* 버튼 */
+        .btn-primary {
+            background-color: #3182f6 !important;
+            color: #ffffff !important;
+            padding: 12px 24px;
+            text-decoration: none !important;
+            font-weight: bold;
+            font-size: 14px;
+            display: inline-block;
+            mso-padding-alt: 0;
+            text-align: center;
+            border: 0;
+        }
+        
+        /* 태그 */
+        .tag {
+            background-color: #f8f9fa;
+            color: #6c757d;
+            padding: 4px 8px;
+            font-size: 11px;
+            font-weight: 500;
+            display: inline-block;
+            margin-right: 6px;
+            margin-bottom: 4px;
+            border: 1px solid #e9ecef;
+        }
+        
+        /* Outlook 전용 둥근 모서리 해제 */
+        <!--[if mso]>
+        .no-radius {
+            border-radius: 0 !important;
+        }
+        <![endif]-->
+        
+        /* 모바일 반응형 */
+        @media only screen and (max-width: 600px) {
+            .email-container {
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            
+            .mobile-padding {
+                padding-left: 15px !important;
+                padding-right: 15px !important;
+            }
+            
+            .mobile-center {
+                text-align: center !important;
+            }
+            
+            .mobile-stack {
+                display: block !important;
+                width: 100% !important;
+            }
+            
+            .mobile-hide {
+                display: none !important;
+            }
+            
+            .mobile-full {
+                width: 100% !important;
+                height: auto !important;
+            }
+            
+            .card-container {
+                width: 100% !important;
+                display: block !important;
+                margin-bottom: 10px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 미리보기 텍스트 -->
+    <div style="display:none; font-size:1px; color:#fefefe; line-height:1px; max-height:0px; max-width:0px; opacity:0; overflow:hidden;">
+        mySUNI 뉴스레터 - 이번 주 추천 콘텐츠와 유용한 정보들을 확인해보세요!
+        &nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌&nbsp;‌
+    </div>
+    
+    <!-- 메인 테이블 -->
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#f7f9fc; margin:0; padding:0;">
+        <tr>
+            <td align="center" style="padding:20px 10px;">
+                
+                <!-- 이메일 컨테이너 -->
+                <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" class="email-container" style="background-color:#ffffff; max-width:600px;">
+                    
+                    <!-- 헤더 -->
+                    <tr>
+                        <td style="background-color:#3182f6; padding:40px 30px; text-align:center;">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td align="center">
+                                        <h1 style="margin:0; font-size:28px; font-weight:bold; color:#ffffff; margin-bottom:10px; font-family:Arial,sans-serif;">
+                                            mySUNI
+                                        </h1>
+                                        
+                                        <!-- Outlook용 원형 아바타 - VML 사용 -->
+                                        <!--[if mso]>
+                                        <v:oval xmlns:v="urn:schemas-microsoft-com:vml" style="width:60px; height:60px; margin:15px auto;" fillcolor="#ff4757" stroked="false">
+                                            <v:textbox style="mso-fit-shape-to-text:true" inset="0,20px,0,0">
+                                                <center style="color:#ffffff; font-size:20px;">😊</center>
+                                            </v:textbox>
+                                        </v:oval>
+                                        <![endif]-->
+                                        
+                                        <!-- 비-Outlook용 원형 아바타 -->
+                                        <!--[if !mso]><!-->
+                                        <div style="width:60px; height:60px; background-color:#ff4757; border-radius:50%; margin:15px auto; text-align:center; line-height:60px; font-size:24px; color:#ffffff;">
+                                            😊
+                                        </div>
+                                        <!--<![endif]-->
+                                        
+                                        <!-- 이미지 삽입 위치 - 필요시 주석 해제 -->
+                                        <!-- 
+                                        <img src="your-logo.png" alt="mySUNI" width="60" height="60" style="display:block; margin:15px auto; border-radius:50%;">
+                                        -->
+                                        
+                                        <p style="margin:0; font-size:16px; color:#ffffff; font-family:Arial,sans-serif;">
+                                            매주 전해드리는 따뜻한 소식 📮
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                    <!-- 메인 콘텐츠 -->
+                    <tr>
+                        <td style="padding:30px;" class="mobile-padding">
+                            
+                            <!-- 섹션 제목 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td style="padding-bottom:20px;">
+                                        <h2 style="margin:0; font-size:24px; font-weight:bold; color:#191f28; padding-left:12px; border-left:4px solid #3182f6; font-family:Arial,sans-serif;">
+                                            📰 이번 주 추천 콘텐츠
+                                        </h2>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- 3열 그리드 - 고정 크기로 통일 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <!-- 첫 번째 행 -->
+                                <tr>
+                                    <!-- 카드 1 -->
+                                    <td width="180" style="padding:5px;" valign="top" class="card-container">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="180" style="background-color:#ffffff; border:1px solid #e9ecef; width:180px;">
+                                            <tr>
+                                                <td style="background-color:#ff6b35; padding:0; text-align:center; color:#ffffff; font-size:12px; height:80px; vertical-align:middle;">
+                                                    <!-- 이미지 삽입 위치 1 -->
+                                                    <!-- <img src="ai-tech-thumbnail.jpg" alt="AI 기술" width="180" height="80" style="display:block; width:180px; height:80px; object-fit:cover;"> -->
+                                                    🤖 AI 기술
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:12px; height:80px; vertical-align:top;">
+                                                    <p style="margin:0; font-size:13px; font-weight:bold; color:#191f28; margin-bottom:6px; line-height:1.3; font-family:Arial,sans-serif;">
+                                                        AI가 바꾸는 일상의 모든 순간
+                                                    </p>
+                                                    <p style="margin:0; font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">
+                                                        📅 09.20 &nbsp; 👁️ 1.2k
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    
+                                    <!-- 카드 2 -->
+                                    <td width="180" style="padding:5px;" valign="top" class="card-container">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="180" style="background-color:#ffffff; border:1px solid #e9ecef; width:180px;">
+                                            <tr>
+                                                <td style="background-color:#667eea; padding:0; text-align:center; color:#ffffff; font-size:12px; height:80px; vertical-align:middle;">
+                                                    <!-- 이미지 삽입 위치 2 -->
+                                                    <!-- <img src="startup-thumbnail.jpg" alt="스타트업" width="180" height="80" style="display:block; width:180px; height:80px; object-fit:cover;"> -->
+                                                    📈 스타트업
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:12px; height:80px; vertical-align:top;">
+                                                    <p style="margin:0; font-size:13px; font-weight:bold; color:#191f28; margin-bottom:6px; line-height:1.3; font-family:Arial,sans-serif;">
+                                                        2025 스타트업 생태계 트렌드
+                                                    </p>
+                                                    <p style="margin:0; font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">
+                                                        📅 09.19 &nbsp; 👁️ 856
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    
+                                    <!-- 카드 3 -->
+                                    <td width="180" style="padding:5px;" valign="top" class="card-container">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="180" style="background-color:#ffffff; border:1px solid #e9ecef; width:180px;">
+                                            <tr>
+                                                <td style="background-color:#2ed573; padding:0; text-align:center; color:#ffffff; font-size:12px; height:80px; vertical-align:middle;">
+                                                    <!-- 이미지 삽입 위치 3 -->
+                                                    <!-- <img src="lifestyle-thumbnail.jpg" alt="라이프스타일" width="180" height="80" style="display:block; width:180px; height:80px; object-fit:cover;"> -->
+                                                    🌱 라이프스타일
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:12px; height:80px; vertical-align:top;">
+                                                    <p style="margin:0; font-size:13px; font-weight:bold; color:#191f28; margin-bottom:6px; line-height:1.3; font-family:Arial,sans-serif;">
+                                                        지속가능한 라이프스타일
+                                                    </p>
+                                                    <p style="margin:0; font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">
+                                                        📅 09.18 &nbsp; 👁️ 674
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                
+                                <!-- 두 번째 행 -->
+                                <tr>
+                                    <!-- 카드 4 -->
+                                    <td width="180" style="padding:5px;" valign="top" class="card-container">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="180" style="background-color:#ffffff; border:1px solid #e9ecef; width:180px;">
+                                            <tr>
+                                                <td style="background-color:#ff4757; padding:0; text-align:center; color:#ffffff; font-size:12px; height:80px; vertical-align:middle;">
+                                                    <!-- 이미지 삽입 위치 4 -->
+                                                    <!-- <img src="business-thumbnail.jpg" alt="비즈니스" width="180" height="80" style="display:block; width:180px; height:80px; object-fit:cover;"> -->
+                                                    💼 비즈니스
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:12px; height:80px; vertical-align:top;">
+                                                    <p style="margin:0; font-size:13px; font-weight:bold; color:#191f28; margin-bottom:6px; line-height:1.3; font-family:Arial,sans-serif;">
+                                                        디지털 마케팅 최신 트렌드
+                                                    </p>
+                                                    <p style="margin:0; font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">
+                                                        📅 09.17 &nbsp; 👁️ 923
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    
+                                    <!-- 카드 5 -->
+                                    <td width="180" style="padding:5px;" valign="top" class="card-container">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="180" style="background-color:#ffffff; border:1px solid #e9ecef; width:180px;">
+                                            <tr>
+                                                <td style="background-color:#88d8c0; padding:0; text-align:center; color:#ffffff; font-size:12px; height:80px; vertical-align:middle;">
+                                                    <!-- 이미지 삽입 위치 5 -->
+                                                    <!-- <img src="dev-thumbnail.jpg" alt="개발" width="180" height="80" style="display:block; width:180px; height:80px; object-fit:cover;"> -->
+                                                    💻 개발
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:12px; height:80px; vertical-align:top;">
+                                                    <p style="margin:0; font-size:13px; font-weight:bold; color:#191f28; margin-bottom:6px; line-height:1.3; font-family:Arial,sans-serif;">
+                                                        웹 개발 프레임워크 비교
+                                                    </p>
+                                                    <p style="margin:0; font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">
+                                                        📅 09.16 &nbsp; 👁️ 1.5k
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    
+                                    <!-- 카드 6 -->
+                                    <td width="180" style="padding:5px;" valign="top" class="card-container">
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="180" style="background-color:#ffffff; border:1px solid #e9ecef; width:180px;">
+                                            <tr>
+                                                <td style="background-color:#ffa726; padding:0; text-align:center; color:#ffffff; font-size:12px; height:80px; vertical-align:middle;">
+                                                    <!-- 이미지 삽입 위치 6 -->
+                                                    <!-- <img src="design-thumbnail.jpg" alt="디자인" width="180" height="80" style="display:block; width:180px; height:80px; object-fit:cover;"> -->
+                                                    🎨 디자인
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding:12px; height:80px; vertical-align:top;">
+                                                    <p style="margin:0; font-size:13px; font-weight:bold; color:#191f28; margin-bottom:6px; line-height:1.3; font-family:Arial,sans-serif;">
+                                                        UX/UI 디자인 원칙과 실무 팁
+                                                    </p>
+                                                    <p style="margin:0; font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">
+                                                        📅 09.15 &nbsp; 👁️ 742
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- 하이라이트 섹션 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-top:30px;">
+                                <tr>
+                                    <td style="padding-bottom:20px;">
+                                        <h2 style="margin:0; font-size:24px; font-weight:bold; color:#191f28; padding-left:12px; border-left:4px solid #3182f6; font-family:Arial,sans-serif;">
+                                            🔥 이번 주 하이라이트
+                                        </h2>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- 통계 섹션 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-bottom:20px;">
+                                <tr>
+                                    <td width="200" style="padding:5px;" align="center">
+                                        <div style="background-color:#f8f9fa; padding:15px; text-align:center; border:1px solid #e9ecef; width:180px;">
+                                            <div style="font-size:20px; font-weight:bold; color:#3182f6; margin-bottom:4px; font-family:Arial,sans-serif;">1,247</div>
+                                            <div style="font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">구독자</div>
+                                        </div>
+                                    </td>
+                                    <td width="200" style="padding:5px;" align="center">
+                                        <div style="background-color:#f8f9fa; padding:15px; text-align:center; border:1px solid #e9ecef; width:180px;">
+                                            <div style="font-size:20px; font-weight:bold; color:#3182f6; margin-bottom:4px; font-family:Arial,sans-serif;">98%</div>
+                                            <div style="font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">만족도</div>
+                                        </div>
+                                    </td>
+                                    <td width="200" style="padding:5px;" align="center">
+                                        <div style="background-color:#f8f9fa; padding:15px; text-align:center; border:1px solid #e9ecef; width:180px;">
+                                            <div style="font-size:20px; font-weight:bold; color:#3182f6; margin-bottom:4px; font-family:Arial,sans-serif;">15</div>
+                                            <div style="font-size:11px; color:#8b95a1; font-family:Arial,sans-serif;">이번 주 소식</div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- 메인 아티클 카드 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#ffffff; border:1px solid #e9ecef; margin:20px 0;">
+                                <tr>
+                                    <td style="padding:20px;">
+                                        <!-- 카드 헤더 -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr>
+                                                <td width="40" style="padding-right:12px;" valign="top">
+                                                    <div style="width:40px; height:40px; background-color:#3182f6; text-align:center; line-height:40px; color:#ffffff; font-size:16px; border:2px solid #f8f9fa;">
+                                                        🚀
+                                                    </div>
+                                                </td>
+                                                <td valign="top">
+                                                    <h3 style="margin:0; font-size:18px; font-weight:bold; color:#191f28; margin-bottom:6px; line-height:1.3; font-family:Arial,sans-serif;">
+                                                        AI가 바꾸는 일상의 모든 순간
+                                                    </h3>
+                                                    <p style="margin:0; font-size:13px; color:#8b95a1; font-family:Arial,sans-serif;">
+                                                        2025.09.20 • 김수니 에디터
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- 메인 이미지 삽입 위치 -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin:15px 0;">
+                                            <tr>
+                                                <td>
+                                                    <!-- 이미지 삽입 위치 - 메인 아티클 -->
+                                                    <!-- <img src="main-article-image.jpg" alt="AI 기술" width="100%" style="display:block; max-width:100%; height:auto;"> -->
+                                                    <div style="background-color:#ff6b35; padding:40px; text-align:center; color:#ffffff; font-size:14px;">
+                                                        🤖 메인 아티클 이미지 위치<br>
+                                                        <small style="font-size:11px; opacity:0.8;">권장 크기: 560 x 200px</small>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- 카드 콘텐츠 -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr>
+                                                <td style="padding:15px 0;">
+                                                    <p style="margin:0; font-size:14px; color:#4e5968; line-height:1.6; font-family:Arial,sans-serif;">
+                                                        새로운 AI 기술이 우리의 일상을 어떻게 변화시키고 있는지 살펴봅니다. 스마트 홈부터 개인 비서까지, 더 편리하고 스마트한 생활을 위한 혁신적인 솔루션들을 만나보세요.
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- 태그들 -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr>
+                                                <td style="padding-bottom:15px;">
+                                                    <span class="tag">AI</span>
+                                                    <span class="tag">스마트홈</span>
+                                                    <span class="tag">혁신</span>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- 버튼 -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0">
+                                            <tr>
+                                                <td>
+                                                    <!--[if mso]>
+                                                    <v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="#" style="height:40px;v-text-anchor:middle;width:140px;" fillcolor="#3182f6" stroke="false">
+                                                    <w:anchorlock/>
+                                                    <center style="color:#ffffff;font-family:Arial,sans-serif;font-size:14px;font-weight:bold;">자세히 보기 →</center>
+                                                    </v:roundrect>
+                                                    <![endif]-->
+                                                    <!--[if !mso]><!-->
+                                                    <a href="#" class="btn-primary" style="background-color:#3182f6; color:#ffffff; padding:12px 24px; text-decoration:none; font-weight:bold; font-size:14px; display:inline-block;">자세히 보기 →</a>
+                                                    <!--<![endif]-->
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- 하이라이트 박스 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#3182f6; margin:25px 0;">
+                                <tr>
+                                    <td style="padding:25px; color:#ffffff;">
+                                        <h3 style="margin:0; font-size:18px; font-weight:bold; color:#ffffff; margin-bottom:10px; font-family:Arial,sans-serif;">
+                                            💡 mySUNI의 생산성 팁
+                                        </h3>
+                                        <p style="margin:0; font-size:14px; line-height:1.6; color:#ffffff; font-family:Arial,sans-serif;">
+                                            <strong>2분 룰을 활용해보세요!</strong><br>
+                                            2분 안에 끝낼 수 있는 일은 미루지 말고 바로 처리하세요. 작은 습관이 큰 변화를 만들어낸답니다. 📈
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- 다음 주 미리보기 -->
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-top:25px;">
+                                <tr>
+                                    <td style="padding-bottom:15px;">
+                                        <h2 style="margin:0; font-size:24px; font-weight:bold; color:#191f28; padding-left:12px; border-left:4px solid #3182f6; font-family:Arial,sans-serif;">
+                                            📬 다음 주 미리보기
+                                        </h2>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color:#f8f9fa; border:1px solid #e9ecef;">
+                                <tr>
+                                    <td style="padding:20px;">
+                                        <p style="margin:0; color:#4e5968; font-size:14px; line-height:1.6; font-family:Arial,sans-serif;">
+                                            <strong style="color:#191f28;">🎯 다음 주에는</strong><br>
+                                            • 새로운 모바일 앱 개발 트렌드<br>
+                                            • 효과적인 팀 커뮤니케이션 방법<br>
+                                            • 건강한 재택근무 환경 만들기<br>
+                                            등의 유용한 소식들을 준비했어요!
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                        </td>
+                    </tr>
+                    
+                    <!-- 푸터 -->
+                    <tr>
+                        <td style="background-color:#f8f9fa; padding:30px;" class="mobile-padding">
+                            <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                <tr>
+                                    <td align="center">
+                                        <h3 style="margin:0; font-size:16px; font-weight:bold; color:#191f28; margin-bottom:10px; font-family:Arial,sans-serif;">
+                                            mySUNI와 함께해요! 🤗
+                                        </h3>
+                                        <p style="margin:0; font-size:13px; color:#8b95a1; line-height:1.5; margin-bottom:15px; font-family:Arial,sans-serif;">
+                                            매주 월요일, 선별된 소식과 유용한 팁을 전해드립니다.
+                                        </p>
+                                        
+                                        <!-- 소셜 버튼들 -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:15px auto;">
+                                            <tr>
+                                                <td style="padding:0 4px;">
+                                                    <a href="#" style="display:inline-block; width:32px; height:32px; background-color:#3182f6; color:#ffffff; text-decoration:none; text-align:center; line-height:32px; font-size:14px;">
+                                                        💬
+                                                    </a>
+                                                </td>
+                                                <td style="padding:0 4px;">
+                                                    <a href="#" style="display:inline-block; width:32px; height:32px; background-color:#3182f6; color:#ffffff; text-decoration:none; text-align:center; line-height:32px; font-size:14px;">
+                                                        📸
+                                                    </a>
+                                                </td>
+                                                <td style="padding:0 4px;">
+                                                    <a href="#" style="display:inline-block; width:32px; height:32px; background-color:#3182f6; color:#ffffff; text-decoration:none; text-align:center; line-height:32px; font-size:14px;">
+                                                        📺
+                                                    </a>
+                                                </td>
+                                                <td style="padding:0 4px;">
+                                                    <a href="#" style="display:inline-block; width:32px; height:32px; background-color:#3182f6; color:#ffffff; text-decoration:none; text-align:center; line-height:32px; font-size:14px;">
+                                                        🔗
+                                                    </a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- 푸터 링크들 -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin:15px auto;">
+                                            <tr>
+                                                <td style="padding:0 8px; border-right:1px solid #dee2e6;">
+                                                    <a href="#" style="color:#3182f6; text-decoration:none; font-size:12px; font-family:Arial,sans-serif;">구독 해지</a>
+                                                </td>
+                                                <td style="padding:0 8px; border-right:1px solid #dee2e6;">
+                                                    <a href="#" style="color:#3182f6; text-decoration:none; font-size:12px; font-family:Arial,sans-serif;">웹에서 보기</a>
+                                                </td>
+                                                <td style="padding:0 8px; border-right:1px solid #dee2e6;">
+                                                    <a href="#" style="color:#3182f6; text-decoration:none; font-size:12px; font-family:Arial,sans-serif;">친구에게 공유</a>
+                                                </td>
+                                                <td style="padding:0 8px;">
+                                                    <a href="#" style="color:#3182f6; text-decoration:none; font-size:12px; font-family:Arial,sans-serif;">문의하기</a>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                        
+                                        <!-- 저작권 정보 -->
+                                        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+                                            <tr>
+                                                <td align="center" style="padding-top:15px; border-top:1px solid #dee2e6;">
+                                                    <p style="margin:0; font-size:11px; color:#adb5bd; line-height:1.4; font-family:Arial,sans-serif;">
+                                                        © 2025 mySUNI. 모든 권리 보유.<br>
+                                                        서울특별시 강남구 테헤란로 123길 45<br>
+                                                        이 이메일은 구독을 요청하신 분들께만 발송됩니다.
+                                                    </p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+    
+    <!-- Outlook VML 지원 -->
+    <!--[if mso]>
+    <style type="text/css">
+        .mobile-hide { display:block !important; }
+        .mobile-stack { display:table-cell !important; }
+        .no-radius { border-radius:0 !important; }
+    </style>
+    <![endif]-->
+    
+</body>
+</html>
